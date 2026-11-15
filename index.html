@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Noto+Serif+JP:wght@200..900&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="style.css">
+   <title>星見表</title>
+</head>
+
+<body>
+   <header>
+      <span id="wareki1"></span>年（<input type="text" id="year" size="4" maxlength="4" style="text-align: center;">年）<b>厄年</b>&吉凶早見表
+   </header>
+   <div class="parent">
+      <div class="container" id="container">
+         <div class="hosi">●</div>
+         <div class="hosi">◑</div>
+         <div class="hosi">○</div>
+         <div class="hosi">◐</div>
+         <div class="hosi">○</div>
+         <div class="hosi">●</div>
+         <div class="hosi">●</div>
+         <div class="hosi">◑</div>
+         <div class="hosi">○</div>
+
+         <div class="kusei">九紫火星</div>
+         <div class="kusei">一白水星</div>
+         <div class="kusei">二黒土星</div>
+         <div class="kusei">三碧木星</div>
+         <div class="kusei">四緑木星</div>
+         <div class="kusei">五黄土星</div>
+         <div class="kusei">六白金星</div>
+         <div class="kusei">七赤金星</div>
+         <div class="kusei">八白土星</div>
+
+      </div>
+      <div class="left">
+         <div class="lc title" id="wareki2">令和<span class="tcy">10</span>年の運勢</div>
+         <div class="lc red" id="seireki">二〇二七年</div>
+         <div class="lc black">生まれ年</div>
+         <div class="lc age">数え歳</div>
+         <div class="lc black">干支</div>
+         <div class="lc yakudosi">厄年</div>
+      </div>
+   </div>
+</body>
+
+<script src="main.js"></script>
+</html>
