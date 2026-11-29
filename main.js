@@ -35,30 +35,17 @@ input.onchange = () => {
     }).join('') + "年";
 
 
-    container.innerHTML = `
-         <div class="hosi">●</div>
-         <div class="hosi">◑</div>
-         <div class="hosi">○</div>
-         <div class="hosi">◐</div>
-         <div class="hosi">○</div>
-         <div class="hosi">●</div>
-         <div class="hosi">●</div>
-         <div class="hosi">◑</div>
-         <div class="hosi">○</div>
-
-         <div class="kusei">${kuseiList[(thisYear + 7) % 9]}</div>
-         <div class="kusei">${kuseiList[(thisYear + 6) % 9]}</div>
-         <div class="kusei">${kuseiList[(thisYear + 5) % 9]}</div>
-         <div class="kusei">${kuseiList[(thisYear + 4) % 9]}</div>
-         <div class="kusei">${kuseiList[(thisYear + 3) % 9]}</div>
-         <div class="kusei">${kuseiList[(thisYear + 2) % 9]}</div>
-         <div class="kusei">${kuseiList[(thisYear + 1) % 9]}</div>
-         <div class="kusei">${kuseiList[(thisYear + 0) % 9]}</div>
-         <div class="kusei">${kuseiList[(thisYear + 8) % 9]}</div>
-
-    `;
+    const symbols = ["●", "◑", "○", "◐", "○", "●", "●", "◑", "○"];
+    const rows = [
+        `<tr>${symbols.map(symbol => `<td class="hosi"><span class="hosi-symbol">${symbol}</span></td>`).join('')}</tr>`,
+        `<tr>${Array.from({length: 9}, (_, index) => {
+            const kusei = kuseiList[(thisYear + 7 - index + 9) % 9];
+            return `<td class="kusei"><span class="kusei-text">${kusei}</span></td>`;
+        }).join('')}</tr>`
+    ];
 
     for (let i = 91; i > 0; i = i - 9) {
+        const cells = [];
         for (let j = 0; j < 9; j++) {
             const age = i + j;
             const date = new Date(thisYear - age + 1, 11, 31, 0, 0 , 0);
@@ -67,18 +54,21 @@ input.onchange = () => {
             const yaku = yakudosi.has(age) ? " yaku": "";
             const ad = thisYear - age + 1;
 
-            container.innerHTML += `
-            <div class="hosi-mawari${yaku}">
+            cells.push(`
+            <td class="hosi-mawari${yaku}">
                 <div class="ac ad${ad}">${ad}</div>
                 <div class="era ${era}">${era}</div>
                 <div class="nen nen${nen}">${nen}年</div>
                 <div class="age age${age}">${age}歳</div>
                 <div class="eto ${eto}">${eto}</div>
-            </div>
-            `
+            </td>
+            `);
 
         }
+        rows.push(`<tr>${cells.join('')}</tr>`);
     }
+
+    container.innerHTML = `<tbody>${rows.join('')}</tbody>`;
 }
 
 input.onchange();

@@ -36,33 +36,41 @@ header {
 }
 
 .container {
-    display: grid;
-    place-items: center;
-    grid-template-rows: 10vw 9fr;
-    grid-template-columns: 10vw 11fr;
-    gap: 1px;
+    width: calc(90vw + 10px);
+    table-layout: fixed;
+    border-collapse: collapse;
     border: 1px solid red;
-    rule: 1px solid red;
-    rule-break: none; /* 交差部分できれいに交わる指定 */
+}
 
+.container td {
+    border: 1px solid red;
+    padding: 0;
+    text-align: center;
 }
 
 .hosi {
     font-size: 9vw;
     width: 10vw;
+    height: 10vw;
+    line-height: 10vw;
     text-align: center;
-    grid-row: 1;
+}
+
+.hosi-symbol {
+    display: inline-block;
     transform: translateY(-0.6vw);
 }
 
 .kusei {
-    display: inline-block;
     font-size: 3vw;
-    transform: scale(1, 0.9) translateY(-0.3vw);
     font-weight: bold;
     writing-mode: vertical-lr;
     white-space: nowrap;
-    grid-row: 2;
+}
+
+.kusei-text {
+    display: inline-block;
+    transform: scale(1, 0.9) translateY(-0.3vw);
 }
 
 .page {
@@ -125,8 +133,6 @@ header {
 
 
 .hosi-mawari {
-    width: 100%;
-    height: 100%;
     font-size: 1.6vw;
     font-weight: bold;
     text-align: center;
