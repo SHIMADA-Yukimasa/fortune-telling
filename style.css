@@ -107,7 +107,7 @@ header {
     .title {
         color: white;
         background-color: red;
-        padding: 1vw;
+        padding: .8cqw;
     }
 
     .red {
@@ -116,7 +116,7 @@ header {
 
     .yakudosi {
         background-color: yellow;
-        padding: 1vw;
+        padding: .7cqw;
 
     }
 
