@@ -24,7 +24,7 @@ header {
     }
 
     b {
-        background-color: oklch(96.80% 0.16 109.77);
+        background-color: oklch(96.80% 0.211 109.77);
     }
 
 }
@@ -39,11 +39,11 @@ header {
     width: calc(90vw + 10px);
     table-layout: fixed;
     border-collapse: collapse;
-    border: 1px solid oklch(62.80% 0.16 29.23);
+    border: 1px solid oklch(62.80% 0.2577 29.23);
 }
 
 .container td {
-    border: 1px solid oklch(62.80% 0.16 29.23);
+    border: 1px solid oklch(62.80% 0.2577 29.23);
     padding: 0;
     text-align: center;
 }
@@ -89,7 +89,7 @@ header {
     width: 8%;
     border-style: solid;
     gap: 1px;
-    border-color: oklch(62.80% 0.16 29.23);
+    border-color: oklch(62.80% 0.2577 29.23);
     border-width: 1px 1px 1px 0px;
     display: flex;
     align-items: center;
@@ -106,12 +106,12 @@ header {
 
     .title {
         color: oklch(100% 0.00 89.88);
-        background-color: oklch(62.80% 0.16 29.23);
+        background-color: oklch(62.80% 0.2577 29.23);
         padding: .8vw;
     }
 
     .red {
-        color: oklch(62.80% 0.16 29.23);
+        color: oklch(62.80% 0.2577 29.23);
     }
 
     .yakudosi {
@@ -119,7 +119,7 @@ header {
         display: flex;
         align-items: center;
         justify-content: center;
-        background-color: oklch(96.80% 0.16 109.77);
+        background-color: oklch(96.80% 0.211 109.77);
         background-clip: content-box;
 
     }
@@ -150,7 +150,7 @@ header {
     
     .ac {
         font-size: 1.2vw;
-        color: oklch(51.98% 0.16 142.50);
+        color: oklch(56.64% 0.2948 142.50);
         letter-spacing: 0.2vw;
         text-indent: 0.2vw;
 
@@ -161,7 +161,7 @@ header {
     }
 
     .平成 {
-        color: oklch(52.56% 0.16 268.04);
+        color: oklch(52.56% 0.1988 268.04);
     }
 
     .令和 {
@@ -171,9 +171,9 @@ header {
 
 }
     .yaku {
-        background-color: oklch(96.80% 0.16 109.77);
+        background-color: oklch(96.80% 0.211 109.77);
 }
 
     .age {
-        color: oklch(53.85% 0.16 29.23);
+        color: oklch(53.85% 0.221 29.23);
     }
