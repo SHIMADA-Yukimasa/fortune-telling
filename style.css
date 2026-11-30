@@ -6,6 +6,7 @@
 body {
   font-family: "Noto Sans JP", sans-serif;
   align-items: center;
+  font-feature-settings: "palt";
 }
 
 header {
